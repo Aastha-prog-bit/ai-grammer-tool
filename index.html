@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Grammar Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <span>AI Grammar Assistant</span>
+    <div class="header-actions">
+      <select class="lang-select tooltip" data-tooltip="Select language">
+        <option>English</option>
+        <option>Hindi</option>
+        <option>French</option>
+        <option>Spanish</option>
+      </select>
+
+      <button id="themeToggle" class="icon-btn tooltip" data-tooltip="Dark / Light mode">
+        🌙
+      </button>
+    </div>
+  </div>
+
+  <!-- CHAT CONTAINER -->
+  <div class="container">
+    <div class="chat-box" id="chatBox">
+      <!-- Messages will appear here -->
+    </div>
+
+    <!-- INPUT ROW -->
+    <div class="input-row">
+      <button id="voiceBtn" class="icon-btn tooltip" data-tooltip="Voice input">🎤</button>
+
+      <input
+        id="userInput"
+        type="text"
+        placeholder="Type a message..."
+      />
+
+      <button
+        id="sendBtn"
+        class="send-btn tooltip"
+        data-tooltip="Send message"
+      >
+        Send
+      </button>
+
+      <button id="stopVoiceBtn" class="icon-btn tooltip" data-tooltip="Stop AI voice">⏹️</button>
+
+      <button id="copyChatBtn" class="icon-btn tooltip" data-tooltip="Copy chat">📋</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
